@@ -193,6 +193,6 @@ pyrightconfig.json
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/visualstudiocode,python
-PetImages
+src/PetImages
 pets_model.keras
 .DS_Store

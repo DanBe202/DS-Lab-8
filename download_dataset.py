@@ -10,7 +10,7 @@ import os
 from tqdm import tqdm
 
 # Check if dataset already exists
-if not os.path.exists("PetImages"):
+if not os.path.exists("src/PetImages"):
     print("Downloading dataset...")
     # Download the dataset from Google Cloud Storage
     response = requests.get("https://storage.googleapis.com/ai-fundamentals/data/petsimages.zip", stream=True)
